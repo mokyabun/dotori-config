@@ -1,0 +1,8 @@
+[submodule "dotfiles"]
+	path = dotfiles
+	url = https://github.com/mokyabun/dotfiles
+	branch = main
+[submodule "hammerspoon"]
+	path = hammerspoon
+	url = https://github.com/mokyabun/hammerspoon
+	branch = main

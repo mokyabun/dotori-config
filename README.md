@@ -11,6 +11,10 @@ Requirements:
 - Homebrew
 
 ```bash
+git clone --recurse-submodules https://github.com/mokyabun/dotori-config
+# or after cloning:
+# git submodule update --init --recursive
+
 bun install
 bun run doctor
 ```

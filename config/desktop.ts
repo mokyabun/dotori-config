@@ -17,7 +17,7 @@ export default (ctx: Context) => {
 
     // Hammerspoon
     ctx.brew.cask('hammerspoon')
-    ctx.file.symlink('~/.config/hammerspoon', '../dotfiles/hammerspoon')
+    ctx.file.symlink('~/.config/hammerspoon', '../hammerspoon')
 
     const hostname = process.env.HOSTNAME || os.hostname()
     const hammerspoonProfile = hostname.toLowerCase().includes('macmini') ? 'macmini' : 'macbook'
