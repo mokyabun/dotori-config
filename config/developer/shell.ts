@@ -20,6 +20,7 @@ export default (ctx: Context) => {
     ctx.brew.install('starship')
     ctx.brew.install('eza')
     ctx.brew.install('fzf')
+    ctx.brew.install('zoxide')
 
     ctx.brew.install('smartmontools')
 
