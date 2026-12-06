@@ -43,3 +43,7 @@ the library's `runCli()` adapter. Relative provider paths are resolved from the 
 bun run check
 bun run format
 ```
+
+## License
+
+[MIT](./LICENSE)
