@@ -1,9 +1,6 @@
-import os from 'node:os'
 import type { Context } from '@mokyabun/dotori'
 
 export default (ctx: Context) => {
-    const home = os.homedir()
-
     // yabai + skhd
     ctx.brew.tap('koekeishiya/formulae')
     ctx.brew.install('koekeishiya/formulae/yabai')
@@ -18,12 +15,8 @@ export default (ctx: Context) => {
     // Hammerspoon
     ctx.brew.cask('hammerspoon')
     ctx.file.symlink('~/.config/hammerspoon', '../hammerspoon')
-
-    const hostname = process.env.HOSTNAME || os.hostname()
-    const hammerspoonProfile = hostname.toLowerCase().includes('macmini') ? 'macmini' : 'macbook'
-    const hammerspoonConfig = `${home}/.config/hammerspoon/${hammerspoonProfile}_init.lua`
     ctx.macos.defaults('hammerspoon', 'org.hammerspoon.Hammerspoon', {
-        MJConfigFile: hammerspoonConfig,
+        MJConfigFile: '~/.config/hammerspoon/init.lua',
     })
 
     // Jankeyborder
