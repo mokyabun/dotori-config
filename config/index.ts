@@ -39,5 +39,5 @@ export default defineConfig((ctx: Context) => {
 
     // ctx.group('security', (g) => security(g))
 
-    ctx.group('game', (g) => game(g))
+    // ctx.group('game', (g) => game(g))
 })
