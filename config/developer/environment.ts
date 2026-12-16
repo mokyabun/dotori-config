@@ -9,6 +9,7 @@ export default (ctx: Context) => {
             '\n',
         ),
     )
+    ctx.brew.install('gh')
 
     // ctx.brew.install('biome')
 
