@@ -3,7 +3,8 @@ import type { Context } from '@mokyabun/dotori'
 export default (ctx: Context) => {
     // yabai + skhd
     ctx.brew.tap('koekeishiya/formulae')
-    ctx.brew.install('koekeishiya/formulae/yabai')
+    // yabai is built from mokyabun/yabai (branch macos27) in ~/Developer/oss/yabai: upstream's
+    // scripting addition does not support macOS 27, and a brew install would overwrite that build.
     ctx.brew.install('koekeishiya/formulae/skhd')
     ctx.file.symlink('~/.config/yabai', '../dotfiles/yabai')
     ctx.file.symlink('~/.config/skhd', '../dotfiles/skhd')
