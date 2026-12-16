@@ -11,6 +11,9 @@ export default (ctx: Context) => {
     )
     ctx.brew.install('gh')
 
+    ctx.brew.install('mise')
+    ctx.file.symlink('~/.config/mise', '../dotfiles/mise')
+
     // ctx.brew.install('biome')
 
     // Node
